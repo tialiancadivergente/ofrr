@@ -107,7 +107,7 @@ export default function Formv1() {
         throw new Error("requestId nao retornado na resposta.");
       }
 
-      window.location.href = `/quiz-oro/?temperature=${temperatura}&requestId=${encodeURIComponent(
+      window.location.href = `/quiz-ofrr/?temperature=${temperatura}&requestId=${encodeURIComponent(
         requestId
       )}&email=${encodeURIComponent(data.email)}&phone=${encodeURIComponent(data.normalizedPhone)}`;
     } catch (error) {
@@ -124,7 +124,7 @@ export default function Formv1() {
       >
         <div className="w-full">
           <div className="bg-[#C0964B] w-full py-4 text-center text-white lg:text-base text-sm">
-            RECOMENDADO PARA SOLTEIRAS, CASADAS E DIVORCIADAS
+            RECOMENDADO PARA MULHERES SOLTEIRAS, CASADAS E DIVORCIADAS
           </div>
           <div className="absolute top-20 2xl:right-80 xl:right-40 right-0 w-[373px] bg-no-repeat hidden md:flex">
             <Image
@@ -182,10 +182,10 @@ export default function Formv1() {
               </p>
 
               <p className="lg:text-2xl text-sm text-left text-white font-special-elite mt-6 md:w-full w-[390px] md:mx-0 mx-auto">
-                Comprovado por mais de 53 mil mulheres.
+                Comprovado por mais de 60 mil mulheres.
               </p>
               <p className="lg:text-2xl text-[14px] text-left text-[#C0964B] font-semibold mb-6 md:w-full w-[390px] md:mx-0 mx-auto">
-                03, 04 e 05 de novembro - às 20h (Horário de Brasília)
+                15, 16 e 17 de julho às 20h
               </p>
 
               <div className="max-w-lg">
@@ -193,88 +193,12 @@ export default function Formv1() {
                   formName={launch}
                   onSubmit={handleLeadCaptureSubmit}
                   submitError={submitError}
-                  emailInputClassName="w-full h-[58px] border border-[#D9D3BA] flex rounded-[200px] flex-1 px-4 py-4 bg-[#F4F0E11A] placeholder:text-[#F4F0E1] text-[#F4F0E1] font-raleway font-medium text-[16px]"
-                  ddiSelectClassName="h-[58px] py-4 pl-10 pr-2 bg-[#F4F0E11A] rounded-l-[200px] border border-[#D9D3BA] border-r-[0px] text-[#F4F0E1] font-raleway font-medium text-[16px] focus:outline-none [&>option]:bg-black [&>option]:text-white"
-                  phoneInputClassName="w-full !h-[58px] px-4 py-4 rounded-r-[200px] bg-[#F4F0E11A] placeholder:text-[#F4F0E1] text-[#F4F0E1] font-raleway font-medium text-[16px] focus:outline-none border border-[#D9D3BA] border-l-[0px]"
+                  emailInputClassName="w-full px-4 h-[48px] py-3 rounded-full bg-white text-[#104448] placeholder:text-[#104448]"
+                  ddiSelectClassName="h-[48px] py-3 pl-10 pr-2 rounded-l-full bg-white text-[#104448] placeholder:text-[#104448] border-r border-gray-300 focus:ring-0 focus:outline-none"
+                  phoneInputClassName="!h-[48px] flex-1 px-4 py-3 rounded-r-full bg-white text-[#104448] placeholder:text-[#104448] focus:outline-none border border-gray-300"
                   buttonClassName="w-full h-14 font-raleway font-extrabold text-[#000000] rounded-[50px] px-6 text-base uppercase tracking-wide transition-all hover:brightness-110 border-2 border-transparent [background:linear-gradient(88.53deg,_#FFD17E_0%,_#B37E21_100%)_padding-box,_linear-gradient(180deg,_#FFDA99_0%,_#AD7512_100%)_border-box] shadow-[0px_6px_13px_0px_rgba(179,126,33,0.25)]"
                 />
               </div>
-
-              {/* <form
-                onSubmit={handleSubmit}
-                id="cadastro"
-                name={launch}
-                className={`space-y-4 lg:max-w-[486px] max-w-[400px] mx-auto md:mx-0`}
-              >
-                <div>
-                  <input
-                    type="email"
-                    id="form-field-email"
-                    placeholder="Seu melhor e-mail"
-                    className={`w-full px-4 py-3 rounded-full bg-white text-[#104448] placeholder:text-[#104448]`}
-                    value={email}
-                    onChange={(e) => setEmail(e.target.value)}
-                    required
-                  />
-                </div>
-
-                <div className="relative">
-                  <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                    <Phone size={18} className="text-gray-500" />
-                  </div>
-                  <div className="flex">
-                    <select
-                      className={`py-3 pl-10 pr-2 rounded-l-full bg-white text-[#104448] placeholder:text-[#104448] border-r border-gray-300 focus:ring-0 focus:outline-none`}
-                      value={ddi}
-                      onChange={(e) => setDdi(e.target.value)}
-                    >
-                      <option value="+55">🇧🇷 +55</option>
-                      <option value="+1">🇺🇸 +1</option>
-                      <option value="+44">🇬🇧 +44</option>
-                      <option value="+351">🇵🇹 +351</option>
-                      <option value="+34">🇪🇸 +34</option>
-                      <option value="+33">🇫🇷 +33</option>
-                      <option value="+49">🇩🇪 +49</option>
-                      <option value="+39">🇮🇹 +39</option>
-                      <option value="+81">🇯🇵 +81</option>
-                      <option value="+86">🇨🇳 +86</option>
-                      <option value="+7">🇷🇺 +7</option>
-                      <option value="+52">🇲🇽 +52</option>
-                      <option value="+54">🇦🇷 +54</option>
-                      <option value="+56">🇨🇱 +56</option>
-                      <option value="+57">🇨🇴 +57</option>
-                    </select>
-                    <input
-                      type="tel"
-                      placeholder="Seu WhatsApp"
-                      id="form-field-telefone"
-                      className={`flex-1 px-4 py-3 rounded-r-full bg-white text-[#104448] placeholder:text-[#104448] focus:outline-none ${!isDark ? "border border-gray-300" : ""
-                        }`}
-                      value={whatsapp}
-                      onChange={handleChange}
-                      name="whatsapp"
-                      required
-                    />
-                  </div>
-                </div>
-
-                <button
-                  type="submit"
-                  style={{
-                    boxShadow: "0 10px 50px 10px rgba(10, 109, 109, 0.6)",
-                  }}
-                  className="w-full bg-[#C0964B] text-white font-bold py-3 px-6 rounded-full shadow-md text-base md:text-lg uppercase tracking-wide transition-all hover:brightness-110"
-                  disabled={isSubmitting}
-                >
-                  <span className="text-white">
-                    {isSubmitting
-                      ? "PROCESSANDO..."
-                      : success
-                        ? "SUCESSO! AGUARDE..."
-                        : "QUERO PARTICIPAR!"}
-                  </span>
-                </button>
-              </form> */}
 
               <div className="flex items-center gap-6 justify-start w-[390px] md:w-full mx-auto md:mx-0 mt-8 text-white font-bold lg:text-base text-sm">
                 <div className="flex items-center gap-1">

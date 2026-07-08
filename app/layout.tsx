@@ -31,7 +31,7 @@ const specialElite = Special_Elite({
 export const metadata: Metadata = {
   title:
     "O Fim das Relações Ruins - o método que poupa seu tempo e te conecta com o parceiro ideal",
-  description: "Comprovado por mais de 53 mil mulheres.",
+  description: "Comprovado por mais de 60 mil mulheres.",
   icons: {
     icon: "/images/cropped-Alianca-Divergente-Logotipo-Favicon-32x32.png",
     shortcut: "/images/cropped-Alianca-Divergente-Logotipo-Favicon-32x32.png",
@@ -73,7 +73,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${spectral.className} ${bebasNeue.variable} ${specialElite.variable}`}
+        className={`${spectral.className} ${spectral.variable} ${bebasNeue.variable} ${specialElite.variable}`}
       >
         <GoogleTagManager />
         <MicrosoftClarity />

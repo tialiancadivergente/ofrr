@@ -10,6 +10,7 @@ const config: Config = {
   theme: {
     extend: {
       fontFamily: {
+        'spectral': ['var(--font-spectral)', 'serif'],
         'bebas-neue': ['var(--font-bebas-neue)', 'sans-serif'],
         'special-elite': ['var(--font-special-elite)', 'cursive'],
       },
