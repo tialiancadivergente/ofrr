@@ -67,23 +67,19 @@ export function calculateTotalScore(
 }
 
 export function resolveFaixaByTotalScore(totalScore: number): string {
-  if (totalScore >= 180.3) {
+  if (totalScore >= 200) {
     return "Faixa A";
   }
 
-  if (totalScore >= 162.7) {
+  if (totalScore >= 182) {
     return "Faixa B";
   }
 
-  if (totalScore >= 136.3) {
+  if (totalScore >= 151) {
     return "Faixa C";
   }
 
-  if (totalScore >= 124.9) {
-    return "Faixa D";
-  }
-
-  return "Faixa E";
+  return "Faixa D";
 }
 
 export function formatAnswersForTracking(
