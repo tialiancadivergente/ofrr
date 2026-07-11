@@ -185,7 +185,7 @@ export default function Formv1() {
                 Comprovado por mais de 60 mil mulheres.
               </p>
               <p className="lg:text-2xl text-[14px] text-left text-[#C0964B] font-semibold mb-6 md:w-full w-[390px] md:mx-0 mx-auto">
-                15, 16 e 17 de julho às 20h
+                14, 15 e 16 de julho às 20h
               </p>
 
               <div className="max-w-lg">
