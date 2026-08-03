@@ -1,8 +1,8 @@
 export const TEMPERATURE_TAG_MAP: Record<string, number> = {
-  'q': 121090,
-  'm': 121090,
-  'f': 121090,
-  't': 121090,
+  'q': 121165,
+  'm': 121165,
+  'f': 121165,
+  't': 121165,
   'o': 0,
   'org': 0
 };
@@ -13,12 +13,12 @@ export type NormalizedTemperature =
   (typeof NORMALIZED_TEMPERATURE_VALUES)[number];
 
 export const TEMPERATURE_TAG_MAP_ORO: Record<string, string> = {
-  'q': '[OFRR][JUL26][TRAFEGO]',
-  'm': '[OFRR][JUL26][TRAFEGO]',
-  'f': '[OFRR][JUL26][TRAFEGO]',
-  't': '[OFRR][JUL26][TRAFEGO]',
-  'o': '[OFRR][JUL26][ORGANICO]',
-  'org': '[OFRR][JUL26][ORGANICO]'
+  'q': '[OFRR] AGO26',
+  'm': '[OFRR] AGO26',
+  'f': '[OFRR] AGO26',
+  't': '[OFRR] AGO26',
+  'o': '[OFRR] AGO26',
+  'org': '[OFRR] AGO26'
 };
 
 export const getTagIdByTemperature = (temperature: string): number | null => {
